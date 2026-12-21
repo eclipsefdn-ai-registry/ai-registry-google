@@ -1,0 +1,13 @@
+{
+  "serverId": "com.googleapis/health-developer",
+  "date": "2026-12-21",
+  "metadata": {
+    "name": "Google Health Developer",
+    "description": "Google-managed remote MCP server for Google Health API developer documentation, letting AI agents search and read the Google Health API, Health Connect and Fitbit Web API migration docs."
+  },
+  "selfPublished": true,
+  "config": {
+    "url": "https://healthdevelopers.googleapis.com/mcp",
+    "type": "streamable-http"
+  }
+}
