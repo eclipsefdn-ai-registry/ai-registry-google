@@ -3,7 +3,7 @@
   "date": "2026-10-02",
   "metadata": {
     "name": "API keys",
-    "description": "Google-managed remote MCP server for Google Cloud API keys, letting AI agents inspect and manage API key resources. Labelled Preview in Google's MCP catalog."
+    "description": "Google-managed remote MCP server for Google Cloud API keys, letting AI agents inspect and manage API key resources."
   },
   "selfPublished": true,
   "config": {

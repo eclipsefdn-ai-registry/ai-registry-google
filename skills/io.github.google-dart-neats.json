@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.google-dart-neats",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/google/dart-neats.git",
+    "path": "re2c/skills/re2c-scanners"
+  }
+}

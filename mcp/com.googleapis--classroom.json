@@ -1,0 +1,13 @@
+{
+  "serverId": "com.googleapis/classroom",
+  "date": "2026-12-21",
+  "metadata": {
+    "name": "Google Classroom",
+    "description": "Google-managed remote MCP server for Google Classroom, letting AI agents read courses, rosters, coursework and submissions and create announcements, coursework and topics."
+  },
+  "selfPublished": true,
+  "config": {
+    "url": "https://classroommcp.googleapis.com/mcp/v1",
+    "type": "streamable-http"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "skillId": "io.github.google-anneal",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/google/anneal.git",
+    "path": [
+      "trusted/cargo-anneal/skills/cargo-anneal",
+      "skills/spec-authoring",
+      "skills/proof-scaling",
+      "skills/boundary-audit"
+    ]
+  }
+}

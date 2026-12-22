@@ -1,0 +1,15 @@
+{
+  "skillId": "io.github.google-meridian-geox",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/google/meridian-geox.git",
+    "path": [
+      "skills/meridian_geox_doc_consultant",
+      "skills/meridian_geox_data_prep",
+      "skills/meridian_geox_design",
+      "skills/meridian_geox_implementation",
+      "skills/meridian_geox_analysis",
+      "skills/meridian_geox_mmm_calibration"
+    ]
+  }
+}

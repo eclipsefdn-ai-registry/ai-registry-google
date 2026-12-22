@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.google-synthetic-respondent-eval",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/google/synthetic-respondent-eval.git",
+    "path": "skills/synthetic-respondent-eval"
+  }
+}
